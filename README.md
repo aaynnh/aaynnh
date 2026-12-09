@@ -23,7 +23,7 @@ More: [SkillWiz AI](https://github.com/aaynnh/skillwiz-ai) (curriculum vs employ
 
 ### 🚀 Currently building
 
-**Quester.ai**, an AI travel companion that helps you experience a city like a local. I'm co-founder, CTO & COO, piloting across five Delhi neighbourhoods.
+[**Quester.ai**](https://github.com/aaynnh/quester-ai) · [live](https://aaynnh.github.io/quester-ai/), an AI local guide that plans real places and outings in Delhi by your time, budget and mood. I'm co-founder, CTO & COO, piloting across five Delhi neighbourhoods.
 
 ### 🧰 Toolkit
 
