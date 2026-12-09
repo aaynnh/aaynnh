@@ -17,7 +17,7 @@ I'm studying two degrees in parallel: Data Science & AI at Masters' Union, Gurug
 | [**LabeLens**](https://github.com/aaynnh/labelens) | RAG chatbot that answers pharmacist questions from 120 official FDA drug labels, in English, Hindi and Hinglish | Python, Gemini, ChromaDB, BM25 |
 | [**DMRC Network Explorer**](https://github.com/aaynnh/dmrc-network-explorer) · [live](https://delhi-metro-network-explorer.aaynnh.chatgpt.site) | Interactive map of all 12 Delhi Metro lines with route-finding | React, TypeScript, SVG |
 | [**Rail Revenue Intelligence**](https://github.com/aaynnh/rail-revenue-intelligence) · [live](https://rrcserdiv.netlify.app/) | Railway revenue dashboard for freight, tender and sundry earnings | React, Recharts |
-| [**BingeBook**](https://github.com/aaynnh/Binge-Book) | Swipe-based book discovery app with reading streaks | React Native, Expo, Supabase |
+| [**BingeBook**](https://github.com/aaynnh/Binge-Book) · [live](https://bingebookind.netlify.app/) | Swipe-based book discovery app with reading streaks | React Native, Expo, Supabase |
 
 More: [SkillWiz AI](https://github.com/aaynnh/skillwiz-ai) (curriculum vs employer skill gaps) · [Gathbandhan](https://github.com/aaynnh/gathbandhan) (wedding-planning marketplace, [live](https://gathbandhan.netlify.app))
 
